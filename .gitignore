@@ -1,0 +1,17 @@
+chest_xray/
+*.jpg
+*.jpeg
+*.png
+!plots/**/*.png
+!plots/**/*.jpg
+!plots/**/*.jpeg
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+# venv
+venv/
+# model files
+*.h5
